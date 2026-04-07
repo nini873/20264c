@@ -13,15 +13,9 @@ MonoBehaviour:
   m_Name: New Dialogue Sequence
   m_EditorClassIdentifier: Assembly-CSharp::DialogueSequence
   lines:
-  - speakerName: 1
-    text: 1
+  - speakerName: "\u4ECB\u7ECD"
+    text: "\u8FD9\u6709\u4E2A\u6309\u94AE"
     portrait: {fileID: 10911, guid: 0000000000000000f000000000000000, type: 0}
-  - speakerName: 2
-    text: 2
+  - speakerName: "\u4ECB\u7ECD"
+    text: "\u6309\u5B83"
     portrait: {fileID: 10913, guid: 0000000000000000f000000000000000, type: 0}
-  - speakerName: 3
-    text: 3
-    portrait: {fileID: 10917, guid: 0000000000000000f000000000000000, type: 0}
-  - speakerName: 4
-    text: 4
-    portrait: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
