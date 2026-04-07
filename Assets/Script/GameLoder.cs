@@ -27,6 +27,7 @@ public class GameLoader : MonoBehaviour
         {
             Destroy(gameObject);
         }
+        SceneManager.LoadSceneAsync("Dialogue UI", LoadSceneMode.Additive);
     }
 
     // 核心方法：加载新关卡

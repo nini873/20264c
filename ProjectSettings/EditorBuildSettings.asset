@@ -14,4 +14,7 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Level_Quiz.unity
     guid: 3d63a3017feec0d4389bfaaa5d2ad36d
+  - enabled: 1
+    path: Assets/Scenes/Dialogue UI.unity
+    guid: 36a68aa29156a8247afa3fca17a145c8
   m_configObjects: {}

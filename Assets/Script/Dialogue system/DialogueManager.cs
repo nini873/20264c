@@ -6,20 +6,25 @@ using TMPro;
 
 public class DialogueManager : MonoBehaviour
 {
+    public static DialogueManager Instance { get; private set; }
+    
     public TextMeshProUGUI dialogueText;
     public TextMeshProUGUI speakerName;
     public Image portrait;
     
     public DialogueSequence dialogueSequence;
 
+    public GameObject dialogueCanvas;
+
     public float charInterval = 0.1f;
     
     private bool isKeyPressed = false;
     private bool isLineFinished = false;
 
-    void Start()
+    void Awake()
     {
-        StartCoroutine(DisplayDialogue(dialogueSequence));
+        Instance = this;
+        dialogueCanvas.SetActive(false);
     }
     
     void Update()
@@ -28,6 +33,21 @@ public class DialogueManager : MonoBehaviour
         {
             isKeyPressed = true;
         }
+    }
+
+    public void StartDialogue()
+    {
+        StartDialogue(dialogueSequence);
+    }
+    public void StartDialogue(DialogueSequence dialogueSequence)
+    {
+        dialogueCanvas.SetActive(true);
+        StartCoroutine(DisplayDialogue(dialogueSequence));
+    }
+
+    private void EndDialogue()
+    {
+        dialogueCanvas.SetActive(false);
     }
 
     public System.Collections.IEnumerator DisplayDialogue(DialogueSequence dialogueSequence)
@@ -42,6 +62,7 @@ public class DialogueManager : MonoBehaviour
             isLineFinished = false;
             isKeyPressed = false;
         }
+        EndDialogue();
     }
 
     private System.Collections.IEnumerator DisplayLine(DialogueLine line)

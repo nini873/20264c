@@ -25,5 +25,6 @@ public class LevelTransitionButton : MonoBehaviour
         {
             Debug.LogError("找不到 GameLoader 实例！请确保从 Main 场景启动游戏。");
         }
+        DialogueManager.Instance.StartDialogue();
     }
 }
